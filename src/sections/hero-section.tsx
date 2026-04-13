@@ -133,7 +133,7 @@ export default function HeroSection() {
       <div className="mt-6">
         {/* Resume CV ATS */}
         <a
-          href="#"
+          href="/satrio-wisnu-adi-pratama-resume.pdf"
           download
           className="group bg-indigo-600 hover:bg-indigo-700 text-white px-7 py-2.5 rounded-lg inline-block"
         >
