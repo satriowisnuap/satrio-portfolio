@@ -51,12 +51,19 @@ export default function ProjectsSection() {
             className="w-72 border border-gray-200 rounded-xl overflow-hidden flex flex-col hover:-translate-y-1 transition duration-300"
           >
             {/* Image container with fixed ratio */}
-            <div className="aspect-video w-full overflow-hidden">
+            <div className="aspect-video w-full overflow-hidden relative group">
               <img
                 src={project.image}
                 alt={project.title}
                 className="w-full h-full object-contain"
               />
+
+              {/* Overlay hover */}
+              <div className="absolute inset-0 bg-black/60 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
+                <span className="text-white text-sm font-semibold tracking-wide">
+                  Click to view project →
+                </span>
+              </div>
             </div>
 
             {/* Content */}

@@ -82,9 +82,16 @@ export default function ExperienceSection() {
             href={experience.link}
             target="_blank"
             rel="noopener noreferrer"
-            className="block w-full border border-gray-200 p-6 rounded-xl hover:-translate-y-1 hover:shadow-md transition duration-300"
+            className="relative block w-full border border-gray-200 p-6 rounded-xl hover:-translate-y-1 hover:shadow-md transition duration-300 group"
           >
-            <div className="flex flex-col md:flex-row items-start gap-3 md:items-center justify-between w-full text-gray-500">
+            {/* Overlay hover */}
+            <div className="absolute inset-0 bg-black/60 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300 rounded-xl z-10">
+              <span className="text-white text-sm font-semibold tracking-wide">
+                View Certificate →
+              </span>
+            </div>
+
+            <div className="flex flex-col md:flex-row items-start gap-3 md:items-center justify-between w-full text-gray-500 relative z-0">
               <div className="flex flex-col md:flex-row items-start md:items-center gap-3">
                 <div className="bg-gray-50 border border-gray-200 rounded-lg p-3">
                   <img
@@ -106,7 +113,7 @@ export default function ExperienceSection() {
               </div>
             </div>
 
-            <ul className="list-disc px-5 mt-6 text-gray-500 space-y-2">
+            <ul className="list-disc px-5 mt-6 text-gray-500 space-y-2 relative z-0">
               {experience.description.map((description) => (
                 <li key={description}>{description}</li>
               ))}
