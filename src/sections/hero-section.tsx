@@ -111,7 +111,7 @@ export default function HeroSection() {
 
       <img
         //  Foto Profil
-        src="/assets/foto-profil.jpeg"
+        src="/assets/foto-profil.png"
         alt="Profile Image"
         className="size-36 rounded-full"
         width={144}
@@ -136,23 +136,22 @@ export default function HeroSection() {
       </p>
 
       {/* Kontak */}
-      <div className="mt-6">
-        {/* Resume CV ATS */}
+      <div className="mt-4">
         <a
-          href="/Satrio_Wisnu_Adi_Pratama_resume.pdf"
-          download
-          className="group bg-indigo-600 hover:bg-indigo-700 text-white px-7 py-2.5 rounded-lg inline-block"
-        >
-          Resume
-          <ArrowRightIcon className="group-hover:translate-x-0.5 transition ml-1 size-5 inline-flex" />
-        </a>
-        {/* Email */}
-        <a
-          href="mailto:satriowisnuap@gmail.com"
+          href="https://satrio-wisnu-adi-pratama.vercel.app"
           target="_blank"
-          className="border border-gray-400 hover:bg-gray-100/70 px-6 py-2.5 rounded-lg ml-4"
+          className="group relative inline-flex items-center gap-2 px-8 py-3 rounded-xl 
+    bg-gradient-to-r from-emerald-500 via-teal-500 to-emerald-600 
+    text-white font-semibold 
+    shadow-lg shadow-emerald-500/30 
+    hover:shadow-emerald-500/50 
+    transition-all duration-300 
+    hover:-translate-y-1 hover:scale-105"
         >
-          Connect me
+          View My Latest Portfolio
+          <ArrowRightIcon className="size-5 transition-transform duration-300 group-hover:translate-x-1" />
+          {/* Glow effect */}
+          <span className="absolute inset-0 rounded-xl bg-emerald-400/20 blur-xl opacity-0 group-hover:opacity-100 transition duration-500"></span>
         </a>
       </div>
 
