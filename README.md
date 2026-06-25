@@ -1,79 +1,133 @@
-# Satrio Portfolio Website
+# Website Portfolio - Satrio Wisnu Adi Pratama
 
-Personal portfolio website built with **Next.js** to showcase my projects, skills, and interests in **networking and web development**.
+Website portfolio pribadi yang dirancang secara modern untuk menampilkan proyek, riwayat pendidikan, pengalaman, keahlian, dan minat di bidang **Computer Networking (Jaringan Komputer)** dan **Web Development**.
 
-## About This Project
+Proyek ini dibangun menggunakan **React**, **Vite**, **TypeScript**, dan **Tailwind CSS v4** dengan pengalaman navigasi yang mulus menggunakan **Lenis smooth scrolling**.
 
-This website is my personal portfolio where I share:
+---
 
-* Projects I have built
-* Technologies and tools I use
-* My skills in networking and web development
-* Contact information
+## 🚀 Fitur & Struktur Halaman
 
-Although I study Informatics Engineering, my main interest is in **computer networking**, while also developing skills in **web application development**.
+Halaman portfolio ini terdiri dari beberapa section utama yang dirancang responsif dan interaktif:
 
-## Tech Stack
+### 1. Hero Section
 
-This project is built using:
+Bagian perkenalan utama yang dinamis dengan visual modern, ringkasan profil singkat, tombol unduh CV, dan tombol navigasi langsung ke bagian kontak.
 
-* **Next.js**
-* **React**
-* **Tailwind CSS**
-* **TypeScript / JavaScript**
-* **Vercel** (for deployment)
+- **Screenshot:**
+  ![Hero Section Screenshot](public/screenshots/hero.png)
 
-## Features
+### 2. About Section
 
-* Responsive modern portfolio design
-* Project showcase section
-* Skills section
-* Contact information
-* Fast performance using Next.js
+Menyajikan penjelasan mendalam mengenai latar belakang akademis (Teknik Informatika) serta kombinasi minat utama di bidang administrasi jaringan dan pengembangan aplikasi web.
 
-## Getting Started
+- **Screenshot:**
+  ![About Section Screenshot](public/screenshots/about.png)
 
-Clone the repository:
+### 3. Education Section
+
+Menampilkan riwayat akademis terstruktur dengan detail institusi, jurusan, periode belajar, serta deskripsi pencapaian/kegiatan selama masa studi.
+
+- **Screenshot:**
+  ![Education Section Screenshot](public/screenshots/education.png)
+
+### 4. Experience Section
+
+Menyajikan riwayat pengalaman kerja, magang, atau organisasi secara kronologis lengkap dengan tugas, tanggung jawab, dan teknologi yang digunakan.
+
+- **Screenshot:**
+  ![Experience Section Screenshot](public/screenshots/experience.png)
+
+### 5. Skills Section
+
+Daftar keahlian teknis yang dikelompokkan secara terstruktur (seperti Networking, Web Development, Database, dan Tools pendukung) lengkap dengan visualisasi persentase tingkat kemahiran atau kategori keahlian.
+
+- **Screenshot:**
+  ![Skills Section Screenshot](public/screenshots/skills.png)
+
+### 6. Projects Section
+
+Galeri proyek-proyek pilihan yang pernah dikerjakan, lengkap dengan deskripsi singkat proyek, daftar teknologi yang digunakan, serta tautan demo/repositori (jika tersedia).
+
+- **Screenshot:**
+  ![Projects Section Screenshot](public/screenshots/projects.png)
+
+### 7. Contact Section
+
+Bagian penutup halaman yang menyediakan formulir atau tautan sosial media aktif (LinkedIn, GitHub, Email, dll.) untuk mempermudah koneksi profesional.
+
+- **Screenshot:**
+  ![Contact Section Screenshot](public/screenshots/contact.png)
+
+---
+
+## 🛠️ Tech Stack & Dependensi
+
+- **Frontend Library:** [React 19](https://react.dev/)
+- **Build Tool:** [Vite 7](https://vitejs.dev/) (Sangat cepat & mendukung Hot Module Replacement)
+- **Styling:** [Tailwind CSS v4](https://tailwindcss.com/)
+- **Bahasa:** [TypeScript](https://www.typescriptlang.org/)
+- **Smooth Scroll:** [Lenis Scroll](https://lenis.darkroom.engineering/)
+- **Icons:** [Lucide React](https://lucide.dev/) & [React Icons](https://react-icons.github.io/react-icons/)
+
+---
+
+## 📦 Memulai Penggunaan Secara Lokal
+
+Ikuti langkah-lang berikut untuk menjalankan proyek ini di komputer Anda:
+
+1. **Clone repositori:**
+
+    ```bash
+    git clone https://github.com/satriowisnuap/satrio-portfolio.git
+    ```
+
+2. **Masuk ke direktori proyek:**
+
+    ```bash
+    cd satrio-portfolio
+    ```
+
+3. **Instal dependensi:**
+
+    ```bash
+    npm install
+    ```
+
+4. **Jalankan server pengembangan (development mode):**
+
+    ```bash
+    npm run dev
+    ```
+
+5. **Buka di peramban:**
+   Akses alamat default Vite di browser Anda: [http://localhost:5173](http://localhost:5173)
+
+---
+
+## 🌐 Deployment
+
+Proyek ini siap dideploy ke platform hosting modern seperti **Vercel**, **Netlify**, atau **GitHub Pages**.
+
+Untuk melakukan build produksi:
 
 ```bash
-git clone https://github.com/username/portfolio.git
+npm run build
 ```
 
-Install dependencies:
+Hasil build akan berada di folder `dist/` dan siap dipublikasikan.
 
-```bash
-npm install
-```
+---
 
-Run the development server:
-
-```bash
-npm run dev
-```
-
-Open in browser:
-
-```
-http://localhost:3000
-```
-
-## Deployment
-
-This project can be easily deployed using **Vercel**.
-
-Steps:
-
-1. Push this project to GitHub
-2. Login to https://vercel.com
-3. Import the repository
-4. Deploy
-
-## Author
+## 👨‍💻 Pembuat
 
 **Satrio Wisnu Adi Pratama**
 
-Networking Enthusiast | Web Developer
+- GitHub: [@satriowisnuap](https://github.com/satriowisnuap)
+- Bidang Minat: Computer Network & Web Development
 
-## License
+---
 
-This project is open source and available under the MIT License.
+## 📄 Lisensi
+
+Proyek ini bersifat open source di bawah lisensi [MIT License](LICENSE).
